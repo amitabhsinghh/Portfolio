@@ -1,0 +1,16 @@
+/* Custom dark scrollbar for Experience section */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #232326; /* dark neutral */
+  border-radius: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #171717; /* Tailwind neutral-900 */
+  border-radius: 8px;
+}
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #232326 #171717;
+}

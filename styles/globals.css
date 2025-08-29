@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './experience-scrollbar.css';
+
+html {
+  scroll-behavior: smooth;
+}
